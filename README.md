@@ -1,4 +1,4 @@
-# postmote: email inboxes for AI agents
+# postmote
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,133 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-postmote: email inboxes for AI agents is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://postmote.com/
+Postmote provides AI agents with dedicated email inboxes that can be created, monitored, and interacted with via a simple API and CLI. It eliminates the need for human‑managed email addresses in automated workflows, enabling agents to sign up for services, receive verification codes, and process messages programmatically. Features include instant inbox creation, real‑time waiting for messages, claim links for human takeover, and optional sending capabilities. The platform supports both sandbox and paid plans, with domain‑customizable inboxes for advanced use cases.
+
+**Areas:** Email · AI agents · Inbox · Verification · API · CLI · MCP
+
+## postmote on APIs.io
+
+Everything profiled for postmote is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/postmote-com/](https://apis.io/providers/postmote-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [postmote Account API](https://apis.io/apis/postmote-com/postmote-com-account-api/) — The Account API from postmote, for account.
+- [postmote Accounts API](https://apis.io/apis/postmote-com/postmote-com-accounts-api/) — The Accounts API from postmote, for accounts.
+- [postmote Challenges API](https://apis.io/apis/postmote-com/postmote-com-challenges-api/) — The Challenges API from postmote, for challenges.
+- [postmote Claims API](https://apis.io/apis/postmote-com/postmote-com-claims-api/) — The Claims API from postmote, for claims.
+- [postmote Domains API](https://apis.io/apis/postmote-com/postmote-com-domains-api/) — The Domains API from postmote, for domains.
+- [postmote Inboxes API](https://apis.io/apis/postmote-com/postmote-com-inboxes-api/) — The Inboxes API from postmote, for inboxes.
+- [postmote Keys API](https://apis.io/apis/postmote-com/postmote-com-keys-api/) — The Keys API from postmote, for keys.
+- [postmote Link Requests API](https://apis.io/apis/postmote-com/postmote-com-link-requests-api/) — The Link Requests API from postmote, for link requests.
+- [postmote Messages API](https://apis.io/apis/postmote-com/postmote-com-messages-api/) — The Messages API from postmote, for messages.
+- [postmote Sent API](https://apis.io/apis/postmote-com/postmote-com-sent-api/) — The Sent API from postmote, for sent.
+- [postmote Webhooks API](https://apis.io/apis/postmote-com/postmote-com-webhooks-api/) — The Webhooks API from postmote, for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [postmote Agentic Access](https://apis.io/agentic-access/postmote-com/postmote-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/postmote-com/postmote-com-account/)
+- [Domain](https://apis.io/schemas/postmote-com/postmote-com-domain/)
+- [Message](https://apis.io/schemas/postmote-com/postmote-com-message/)
+- [MessageSummary](https://apis.io/schemas/postmote-com/postmote-com-message-summary/)
+- [SentMessage](https://apis.io/schemas/postmote-com/postmote-com-sent-message/)
+- [WebhookDelivery](https://apis.io/schemas/postmote-com/postmote-com-webhook-delivery/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Postmote Com Context](https://apis.io/jsonld/postmote-com/postmote-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [postmote API Rules](https://apis.io/rules/postmote-com/postmote-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [postmote Authentication](https://apis.io/security/postmote-com/postmote-com-authentication/)
+- [postmote Domain Security](https://apis.io/security/postmote-com/postmote-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://postmote.com/)
+- [API reference](https://postmote.com/docs/mcp.md)
+- [Terms of service](https://postmote.com/terms)
+- [Privacy policy](https://postmote.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 45.0** — developing · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 65.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 39.8 |
+| Access clarity | 17.0 |
+
+**Agent readiness 54.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/postmote-com/](https://apis.io/providers/postmote-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for postmote: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/postmote-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
